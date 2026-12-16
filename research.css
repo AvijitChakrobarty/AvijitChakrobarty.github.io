@@ -1,0 +1,78 @@
+.lab .wrap{display:grid;grid-template-columns:56% 44%;align-items:center;padding:42px 0}
+.lab figure{width:100%;margin:0}
+.lab figure:before{inset:0}
+.lab figcaption small{font-size:11px;color:#c3e5de}
+.lab figcaption small:before{display:none}
+.lab h1{font-size:clamp(56px,6vw,94px)}
+.lab #motion{color:var(--deep);background:#d5f1eb}
+.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.filters button{font:600 14px "Segoe UI",sans-serif;padding:10px 17px;border:1px solid #aec7c5;border-radius:25px;background:white}
+.filters button:hover{border-color:var(--blue)}
+.filters [aria-pressed=true]{background:var(--deep);color:white;border-color:var(--deep)}
+.filters span{margin-left:auto;color:#486864}
+.study:not([hidden]){display:grid;grid-template-columns:17% 1fr;padding:32px 0;border-top:1px solid var(--line)}
+.study:last-child{padding-bottom:0}
+.stamp strong{display:block;font:34px Georgia;letter-spacing:-1px}
+.stamp span{font-size:14px;display:block;margin-top:5px;color:#52696b}
+.study small,#more small{color:var(--blue);font-weight:bold}
+.study h3{font:normal clamp(23px,2.1vw,31px)/1.23 Georgia,serif;margin:10px 0;letter-spacing:-.024em;max-width:920px}
+.venue{font-style:italic;color:#456168}
+.study summary{display:flex;gap:10px;align-items:center;border:none;padding:14px 0 0;color:var(--blue);font-weight:600;font-size:15px}
+.study summary:after{order:-1;font-weight:400}
+.study details p{padding:0;margin:12px 0;max-width:800px}
+.study details .byline{font-size:14px}
+.study details a,#more a{font-weight:600;color:var(--blue)}
+.service{background:var(--deep);color:white}
+.service h2{margin:12px 0}
+.service p,.service span{color:#c7dfdf}
+.service small{color:var(--gold)}
+.service .tiles{margin-top:34px}
+.service article{border-top:1px solid #507178;padding:22px 0 0;display:flex;flex-direction:column}
+.service h3{margin-bottom:24px}
+.service span,.service a{margin-top:auto;font-size:15px}
+.service a{color:#b3ecdf;text-decoration:underline;text-underline-offset:4px}
+#more .thesis{margin:0}
+#more a{display:inline-block;margin-top:15px}
+@media(max-width:760px){
+.lab .wrap{grid-template-columns:100%}
+.lab figure{max-width:350px;margin:auto}
+.lab .jump{gap:12px;font-size:14px}
+.study:not([hidden]){grid-template-columns:100%;gap:16px}
+.stamp{display:flex;align-items:center;gap:12px}
+.stamp strong{font-size:24px}
+.stamp span{margin:0}
+.filters button{padding:8px 11px;font-size:13px}
+.filters span{width:100%;font-size:14px}
+#more .thesis{padding:20px}
+}
+
+.study:not([hidden]){grid-template-columns:30% minmax(0,1fr);gap:4%;align-items:start;padding:38px 0}
+.visual{background:white;width:100%;position:relative;padding:0;border:1px solid #c8d9d9;border-radius:12px;overflow:hidden;cursor:zoom-in;text-align:left}
+.visual img{width:100%;height:auto;aspect-ratio:1.42;object-fit:contain;display:block}
+.visual span{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;background:#edf4f2;font:13px Consolas,monospace}
+.visual b{font-size:20px}
+.visual:hover{border-color:var(--blue)}
+.study .stamp{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.study .stamp strong{font:600 16px 'Segoe UI',sans-serif}
+.study .stamp span{margin:0;border-left:1px solid #adc5c0;padding-left:12px}
+.study .byline{font-size:14px;margin-top:6px}
+.study details{display:inline-block;margin-right:24px}
+.study details[open]{display:block}
+.study details+a,#enlarged a{font-size:15px;color:var(--blue);font-weight:600}
+#enlarged{padding:18px;border:none;border-radius:12px;width:min(90vw,990px);max-height:94dvh;color:var(--ink)}
+#enlarged::backdrop{background:#061e26de}
+#enlarged form{text-align:right}
+#enlarged button{background:var(--deep);border:0;color:white;border-radius:6px;padding:10px 16px}
+#enlarged img{display:block;max-height:65dvh;max-width:100%;margin:10px auto}
+#enlarged p{margin:8px 0}
+@media(max-width:760px){.study:not([hidden]){grid-template-columns:100%;gap:18px}.visual{max-width:430px}.study details{margin-right:14px}}
+
+.lab .wrap{padding:35px 0 46px}
+.study h3,.study .stamp strong{font-family:var(--serif)}
+.study h3{font-size:clamp(23px,2vw,30px);font-weight:500;letter-spacing:-.033em}
+.study .stamp strong{font:600 16px var(--sans)}
+.filters button{font:600 14px var(--sans)}
+.study .byline{line-height:1.65}
+.service h3{font-size:21px}
+.visual{box-shadow:var(--shadow)}
+@media(max-width:760px){.lab .wrap{padding:44px 0}.lab h1{font-size:clamp(46px,11vw,68px)}}
